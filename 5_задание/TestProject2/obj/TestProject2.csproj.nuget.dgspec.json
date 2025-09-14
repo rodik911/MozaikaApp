@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\4 курс\\УП\\5_задание\\TestProject2\\TestProject2.csproj": {}
+  },
+  "projects": {
+    "D:\\4 курс\\УП\\5_задание\\mosaika_materials\\MozaikaApp.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\4 курс\\УП\\5_задание\\mosaika_materials\\MozaikaApp.csproj",
+        "projectName": "MozaikaApp",
+        "projectPath": "D:\\4 курс\\УП\\5_задание\\mosaika_materials\\MozaikaApp.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "D:\\4 курс\\УП\\5_задание\\TestProject2\\TestProject2.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\4 курс\\УП\\5_задание\\TestProject2\\TestProject2.csproj",
+        "projectName": "TestProject2",
+        "projectPath": "D:\\4 курс\\УП\\5_задание\\TestProject2\\TestProject2.csproj",
+        "packagesPath": "C:\\Users\\79111\\.nuget\\packages\\",
+        "outputPath": "D:\\4 курс\\УП\\5_задание\\TestProject2\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\79111\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "D:\\4 курс\\УП\\5_задание\\mosaika_materials\\MozaikaApp.csproj": {
+                "projectPath": "D:\\4 курс\\УП\\5_задание\\mosaika_materials\\MozaikaApp.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "MSTest.TestAdapter": {
+              "target": "Package",
+              "version": "[2.2.10, )"
+            },
+            "MSTest.TestFramework": {
+              "target": "Package",
+              "version": "[2.2.10, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.1.1, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.7.1, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[3.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

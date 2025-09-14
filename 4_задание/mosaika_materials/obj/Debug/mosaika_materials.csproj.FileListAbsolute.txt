@@ -1,0 +1,4 @@
+D:\4 курс\УП\4_задание\mosaika_materials\obj\Debug\mosaika_materials.csproj.AssemblyReference.cache
+D:\4 курс\УП\4_задание\mosaika_materials\obj\Debug\mosaika_materials.Properties.Resources.resources
+D:\4 курс\УП\4_задание\mosaika_materials\obj\Debug\mosaika_materials.csproj.GenerateResource.cache
+D:\4 курс\УП\4_задание\mosaika_materials\obj\Debug\mosaika_materials.csproj.CoreCompileInputs.cache
